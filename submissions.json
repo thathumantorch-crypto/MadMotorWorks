@@ -1,0 +1,15 @@
+[
+  {
+    "id": "aca26184d8bd",
+    "firstName": "Test",
+    "lastName": "Test",
+    "phone": "Test",
+    "vehicleType": "Electric",
+    "vehicleModel": "Test",
+    "budget": "2222",
+    "description": "Test",
+    "images": [],
+    "status": "declined",
+    "createdAt": "2026-06-01T21:40:10.888968Z"
+  }
+]

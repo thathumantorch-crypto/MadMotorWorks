@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mad Motor Works – Backyard Mechanic Login</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ff6b35'/%3E%3Ctext x='50' y='68' font-family='Arial' font-weight='bold' font-size='50' fill='%23000' text-anchor='middle'%3EMW%3C/text%3E%3C/svg%3E">
+</head>
+<body class="login-page">
+
+  <nav class="navbar">
+    <a href="/" class="logo">
+      <div class="logo-icon">MW</div>
+      <span class="logo-text">Mad Motor Works</span>
+    </a>
+    <div class="nav-links">
+      <a href="/">Submit Request</a>
+      <a href="/login" class="active">Mechanic Login</a>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <div class="login-wrapper">
+      <div class="login-card">
+        <div class="login-badge">&#128736; Backyard Mechanic</div>
+        <h1 class="login-title">Workshop Portal</h1>
+        <p class="login-subtitle">Sign in to manage incoming work requests.</p>
+
+        {% if error %}
+        <div class="login-error">
+          <span>&#9888;</span> {{ error }}
+        </div>
+        {% endif %}
+
+        <form method="POST" action="/login" class="login-form">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter username" required autofocus>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            &#10148; Sign In to Dashboard
+          </button>
+        </form>
+
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div style="margin-bottom:12px;display:flex;justify-content:center;gap:24px;font-size:0.85rem">
+        <a href="/legal" style="color:var(--primary);text-decoration:none">Legal Disclaimers</a>
+        <span style="color:var(--text-muted)">|</span>
+        <a href="/backyard-mechanic" style="color:var(--primary);text-decoration:none">About Backyard Mechanics</a>
+      </div>
+      &copy; 2026 Mad Motor Works. Built for the love of the ride.
+    </footer>
+  </div>
+
+</body>
+</html>
